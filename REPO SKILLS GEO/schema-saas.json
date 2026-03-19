@@ -1,0 +1,47 @@
+{
+  "_comment": "FOUND. — Schema JSON-LD for SaaS — replace all [PLACEHOLDERS]",
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://[DOMAIN]/#organization",
+      "name": "[COMPANY NAME]",
+      "url": "https://[DOMAIN]/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://[DOMAIN]/logo.png"
+      },
+      "description": "[1-2 sentence description of what your SaaS does]",
+      "foundingDate": "[YEAR]",
+      "sameAs": [
+        "https://www.linkedin.com/company/[SLUG]",
+        "https://twitter.com/[HANDLE]",
+        "https://github.com/[ORG]"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://[DOMAIN]/#app",
+      "name": "[PRODUCT NAME]",
+      "url": "https://[DOMAIN]/",
+      "applicationCategory": "[CATEGORY e.g. BusinessApplication]",
+      "operatingSystem": "Web",
+      "description": "[What the SaaS does in 1 sentence]",
+      "offers": {
+        "@type": "Offer",
+        "price": "[PRICE]",
+        "priceCurrency": "EUR"
+      },
+      "author": { "@id": "https://[DOMAIN]/#organization" }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://[DOMAIN]/#website",
+      "url": "https://[DOMAIN]/",
+      "name": "[SITE NAME]",
+      "description": "[Site description]",
+      "inLanguage": "fr-FR",
+      "publisher": { "@id": "https://[DOMAIN]/#organization" }
+    }
+  ]
+}
